@@ -6,8 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "INS4NE9SMP.aternos.me
-    ",
+    "ip": "INS4NE9SMP.aternos.me",
     "port": 23189,
     "version": "1.20.1",
     "try-creative": false
